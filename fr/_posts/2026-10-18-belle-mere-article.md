@@ -1,5 +1,6 @@
 ---
 title: "Quand les langues orientent notre pensée"
+ref: dec-belle-mere-article
 line: decouverte
 format: article
 date: 2026-10-18 11:00:00
