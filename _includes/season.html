@@ -15,7 +15,7 @@
 {%- assign items = site.posts | where: "lang", lang | where: "season", include.key | reverse %}
 <ul class="post-list">
 {%- for post in items %}
-  <li><span class="post-meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+  <li><span class="post-meta">{% include kb-date.html date=post.date lang=lang %}</span>
   <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | remove: "Agentic AI — " | remove: "IA agentique — " | escape }}</a></h3></li>
 {%- endfor %}
 </ul>

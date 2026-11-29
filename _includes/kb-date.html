@@ -1,0 +1,8 @@
+{%- comment -%} Date au format de l'accueil : « 15 Nov 2026 » en anglais, « 15 nov. 2026 » en français. Paramètres : date, lang. {%- endcomment -%}
+{%- if include.lang == "fr" -%}
+  {%- assign kb_mois = "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc." | split: "," -%}
+  {%- assign kb_m = include.date | date: "%-m" | minus: 1 -%}
+  {{- include.date | date: "%-d" }} {{ kb_mois[kb_m] }} {{ include.date | date: "%Y" -}}
+{%- else -%}
+  {{- include.date | date: "%-d %b %Y" -}}
+{%- endif -%}

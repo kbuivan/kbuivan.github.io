@@ -1,13 +1,13 @@
 {%- if page.lang == "fr" -%}
-  {%- assign f_about = "/fr/a-propos/" -%}{%- assign f_about_label = "À propos" -%}{%- assign f_contact = "/fr/contact/" -%}
+  {%- assign f_home = "/fr/" -%}{%- assign f_home_label = "Accueil" -%}{%- assign f_contact = "/fr/contact/" -%}
 {%- else -%}
-  {%- assign f_about = "/about/" -%}{%- assign f_about_label = "About" -%}{%- assign f_contact = "/contact/" -%}
+  {%- assign f_home = "/" -%}{%- assign f_home_label = "Home" -%}{%- assign f_contact = "/contact/" -%}
 {%- endif -%}
 <footer class="site-footer kb-footer">
   <div class="wrapper kb-footer-inner">
     <span><strong>{{ site.title | escape }}</strong> · <span lang="en">{{ site.tagline }}</span></span>
     <span class="kb-footer-links">
-      <a href="{{ f_about | relative_url }}">{{ f_about_label }}</a>
+      <a href="{{ f_home | relative_url }}">{{ f_home_label }}</a>
       <a href="{{ f_contact | relative_url }}">Contact</a>
     </span>
   </div>
