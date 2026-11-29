@@ -126,7 +126,9 @@ h1, h2, h3 { color: $kb-navy; }
 .kb-row-teaser { font-size: 15px; line-height: 1.5; color: #4A5A6C; }
 
 // Page À propos : portrait
-.kb-portrait { float: right; width: 200px; height: 200px; margin: 0 0 20px 28px; box-sizing: border-box; border-radius: 50%; border: 5px solid $kb-coral; overflow: hidden; background: #EDEEEE; display: flex; justify-content: center; align-items: flex-start; }
+.kb-portrait-wrap { float: right; width: 200px; margin: 0 0 20px 28px; text-align: center; }
+.kb-portrait-link { font-size: 15px; font-weight: 700; }
+.kb-portrait { width: 200px; height: 200px; margin: 0 0 10px; box-sizing: border-box; border-radius: 50%; border: 5px solid $kb-coral; overflow: hidden; background: #EDEEEE; display: flex; justify-content: center; align-items: flex-start; }
 .kb-portrait img { width: 84%; height: auto; margin-top: 12px; }
 
 // Formulaire de contact
@@ -226,7 +228,7 @@ h1, h2, h3 { color: $kb-navy; }
   .kb-featured-grid { grid-template-columns: minmax(0, 1fr); }
   .kb-quote { flex: 0 0 auto; }
   .kb-feature-foot { flex-direction: row; }
-  .kb-portrait { float: none; margin: 0 auto 24px; }
+  .kb-portrait-wrap { float: none; margin: 0 auto 24px; }
   .kb-nav { gap: 14px; font-size: 14px; }
   .kb-line-band-inner { padding-top: 22px; padding-bottom: 22px; }
   .kb-line-title { font-size: 26px; }
