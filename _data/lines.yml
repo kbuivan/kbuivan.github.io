@@ -26,6 +26,7 @@
     badge: "Série · 2 saisons"
 
 - key: digital-exhaustion
+  order: newest
   en:
     name: "Digital Exhaustion"
     url: /digital-exhaustion/
@@ -42,6 +43,7 @@
     link: "Lire les textes →"
 
 - key: reflexions
+  order: newest
   en:
     name: "Reflections"
     url: /reflections/
@@ -54,6 +56,7 @@
     link: "Lire les réflexions →"
 
 - key: decouverte
+  order: newest
   en:
     name: "Discovery"
     url: /discovery/
