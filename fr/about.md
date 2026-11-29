@@ -31,6 +31,7 @@ J'aime partir d'une observation simple, d'un mot, d'un comportement ou d'une id�
 
 Le point commun n'est pas le sujet lui-même, mais la démarche : prendre le temps d'examiner ce qui paraît évident.
 
-Je suis Kimty Bui-Van, dirigeante en affaires réglementaires et observatrice curieuse des liens entre technologie, organisations, cultures et expérience humaine.
-
 Merci de votre visite.
+
+<p class="kb-signature"><strong>Kimty Bui-Van</strong><br>
+<em>Dirigeante en affaires réglementaires et observatrice curieuse des liens entre technologie, organisations, cultures et expérience humaine.</em></p>
