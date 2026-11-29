@@ -1,5 +1,6 @@
 ---
 title: "Les plateformes et la postérité"
+ref: de-posterite
 line: digital-exhaustion
 ---
 
