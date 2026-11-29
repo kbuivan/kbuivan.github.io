@@ -1,22 +1,27 @@
 # Lignes éditoriales affichées sur la page d'accueil, dans cet ordre.
 # url : page de la ligne. note : mention affichée sous la description (facultatif).
 # link : libellé du lien en bas de la carte. badge : étiquette sur le visuel (facultatif).
+# tag : nom court affiché sur les étiquettes des textes (facultatif, sinon name).
 
 - key: agentic-ai
   en:
-    name: "Agentic AI"
+    name: "Agentic AI and Human Value"
+    tag: "Agentic AI"
     url: /agentic-ai/
     description: >-
-      A series in seasons on what agentic AI changes in organizations,
-      from preparation to day-to-day work.
+      A series in seasons on what agentic AI changes in organisations,
+      from preparation to day-to-day work. Running through it:
+      responsible leadership and human value.
     link: "Read the series →"
     badge: "Series · 2 seasons"
   fr:
-    name: "IA agentique"
+    name: "IA agentique et valeur de l'humain"
+    tag: "IA agentique"
     url: /fr/agentic-ai/
     description: >-
       Une série en saisons sur ce que l'IA agentique change dans les
-      organisations, de la préparation au travail au quotidien.
+      organisations, de la préparation au travail au quotidien. En
+      filigrane : le leadership responsable et la valeur de l'humain.
     link: "Lire la série →"
     badge: "Série · 2 saisons"
 
@@ -27,7 +32,6 @@
     description: >-
       What digital life costs us, often without our noticing: attention,
       time, critical thinking.
-    note: "Some texts available in French only."
     link: "Read the texts →"
   fr:
     name: "Épuisement numérique"
