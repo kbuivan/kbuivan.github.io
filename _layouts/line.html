@@ -2,10 +2,15 @@
 layout: line-page
 ---
 {%- assign line = site.data.lines | where: "key", page.line | first -%}
-{%- if page.lang == "fr" -%}{%- assign l = line.fr -%}{%- else -%}{%- assign l = line.en -%}{%- endif -%}
+{%- if page.lang == "fr" -%}{%- assign l = line.fr -%}{%- assign t_min = "min de lecture" -%}{%- else -%}{%- assign l = line.en -%}{%- assign t_min = "min read" -%}{%- endif -%}
 <p>{{ l.description }}</p>
 {% if l.note %}<p><em>{{ l.note }}</em></p>{% endif %}
-{%- assign items = site.posts | where: "line", page.line | reverse -%}
+{%- comment -%} Ordre : du plus récent au plus ancien si la ligne porte « order: newest » dans _data/lines.yml, sinon du plus ancien au plus récent {%- endcomment -%}
+{%- if line.order == "newest" -%}
+  {%- assign items = site.posts | where: "line", page.line -%}
+{%- else -%}
+  {%- assign items = site.posts | where: "line", page.line | reverse -%}
+{%- endif -%}
 <ul class="post-list">
 {%- for post in items %}
   {%- comment -%} Un texte dans l'autre langue est masqué s'il existe aussi dans la langue de la page {%- endcomment -%}
@@ -13,7 +18,17 @@ layout: line-page
     {%- assign twin = items | where: "ref", post.ref | where: "lang", page.lang | first -%}
     {%- if twin -%}{%- continue -%}{%- endif -%}
   {%- endif %}
-  <li><span class="post-meta">{{ post.date | date: "%Y-%m-%d" }}</span>
-  <h3><a class="post-link" href="{{ post.url | relative_url }}"{% if post.lang != page.lang %} hreflang="{{ post.lang }}" lang="{{ post.lang }}"{% endif %}>{{ post.title | escape }}</a>{% if post.format == "article" %} <span class="post-meta">· Article</span>{% endif %}</h3></li>
+  {%- comment -%} Temps de lecture (200 mots par minute) et première phrase du texte, comme dans « Latest » sur l'accueil {%- endcomment -%}
+  {%- assign words = post.content | strip_html | number_of_words -%}
+  {%- assign mins = words | plus: 199 | divided_by: 200 -%}
+  {%- assign text = post.excerpt | strip_html | normalize_whitespace | strip -%}
+  {%- if text == "" -%}{%- assign text = post.content | strip_html | normalize_whitespace | strip -%}{%- endif -%}
+  {%- assign first = text | split: ". " | first -%}
+  {%- assign n_first = first | size -%}
+  {%- assign n_text = text | size -%}
+  {%- if n_first < n_text -%}{%- assign first = first | append: "." -%}{%- endif -%}
+  <li><span class="post-meta">{{ post.date | date: "%Y-%m-%d" }} · {{ mins }} {{ t_min }}</span>
+  <h3><a class="post-link" href="{{ post.url | relative_url }}"{% if post.lang != page.lang %} hreflang="{{ post.lang }}" lang="{{ post.lang }}"{% endif %}>{{ post.title | escape }}</a>{% if post.format == "article" %} <span class="post-meta">· Article</span>{% endif %}</h3>
+  <p class="kb-row-teaser" style="margin:4px 0 0;"{% if post.lang != page.lang %} lang="{{ post.lang }}"{% endif %}>{{ first | truncatewords: 50, "…" }}</p></li>
 {%- endfor %}
 </ul>
