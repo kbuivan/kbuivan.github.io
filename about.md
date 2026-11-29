@@ -23,11 +23,11 @@ The second was more personal. As the mother of a child starting higher education
 
 This is how AI became my first field of reflection. I soon noticed that it opened up many others, just as intriguing.
 
-AI, organisations, languages, digital exhaustion and human value may seem to belong to separate worlds. But they often bring me back to the same questions: how we think, how we learn, how we decide, and what remains distinctly human as our tools evolve.
+AI, organisations, languages, digital exhaustion and human value may seem to belong to separate worlds. But they often bring me back to the same lines of inquiry: how we think, how we learn, how we decide, and what remains distinctly human as our tools evolve.
 
-The texts gathered here are content to leave questions open. They grow out of a curiosity for implicit assumptions, rarely questioned certainties and the less visible pathways that other approaches sometimes overlook.
+The texts gathered here are content to leave questions open. They grow out of a curiosity for implicit assumptions, rarely challenged certainties and the less visible pathways that other approaches sometimes overlook.
 
-I like to start from a simple observation, a word, a behaviour or a widely held idea, and then follow the questions it raises. Some of these paths take me well beyond where I started, and it is this journey that I would like to share with you.
+I like to start from a plain fact, a word, a behaviour or a widely held idea, and then pull the thread. Some of these paths take me well beyond where I started, and it is this journey that I would like to share with you.
 
 What these texts have in common is not the subject itself, but the approach: taking the time to examine what seems obvious.
 
