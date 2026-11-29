@@ -148,6 +148,15 @@ h1, h2, h3 { color: $kb-navy; }
 .kb-season-foot .kb-more { margin-top: 0; }
 .kb-back { font-size: 15px; font-weight: 700; }
 
+// Pages des lignes : bandeau en haut de page
+.kb-line-band { position: relative; overflow: hidden; }
+.kb-line-band-decouverte { border-top: 1px solid rgba(255,255,255,0.18); }
+.kb-line-band .kb-visual { position: absolute; top: 0; right: 0; bottom: 0; left: 0; height: auto; }
+.kb-line-band .kb-visual svg { position: absolute; top: 0; right: 0; width: 420px; height: 100%; }
+.kb-line-band-inner { position: relative; padding-top: 34px; padding-bottom: 34px; }
+.kb-line-title { max-width: 720px; margin: 0 auto; font-size: 34px; line-height: 1.2; font-weight: 900; letter-spacing: 0; color: #FFFFFF; }
+.kb-line-band-digital-exhaustion .kb-line-title, .kb-line-band-reflexions .kb-line-title { color: $kb-navy; }
+
 // Tablette à l'horizontale et petits écrans d'ordinateur
 @media screen and (max-width: 1200px) {
   .kb-header-inner { padding-top: 12px; padding-bottom: 12px; }
@@ -176,6 +185,9 @@ h1, h2, h3 { color: $kb-navy; }
   .kb-quote { font-size: 15px; }
   .kb-row { padding: 12px 0; }
   .kb-row-title { font-size: 17px; }
+  .kb-line-band-inner { padding-top: 28px; padding-bottom: 28px; }
+  .kb-line-title { font-size: 30px; }
+  .kb-line-band .kb-visual svg { width: 360px; }
 }
 
 // Tablette à la verticale
@@ -216,4 +228,7 @@ h1, h2, h3 { color: $kb-navy; }
   .kb-feature-foot { flex-direction: row; }
   .kb-portrait { float: none; margin: 0 auto 24px; }
   .kb-nav { gap: 14px; font-size: 14px; }
+  .kb-line-band-inner { padding-top: 22px; padding-bottom: 22px; }
+  .kb-line-title { font-size: 26px; }
+  .kb-line-band .kb-visual svg { width: 240px; opacity: 0.35; }
 }
