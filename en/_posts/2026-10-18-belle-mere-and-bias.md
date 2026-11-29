@@ -22,7 +22,7 @@ Where French merges, English distinguishes.
 In Russian, Korean or Chinese, the word changes depending on whether she is the husband's mother or the wife's mother.<br>
 In Tamil, a mother-in-law can be called by the same term as an aunt, reflecting a tradition in which marriages were often made between families that were already related.
 
-And yet the people being named are the same.
+But the people being named are the same.
 
 French adds an ambiguous mark of affection or courtesy: the *belle*, "beautiful", in *belle-mère*.
 

@@ -20,7 +20,7 @@ Whether this story is true or not does not matter. It moves us because it reveal
 
 We do not just keep a phone number. We keep a presence, an illusion of continuity. A few seconds during which absence seems less final.
 
-And yet even that memory has a price. It can only last as long as someone pays.
+And still, even that memory has a price. It can only last as long as someone pays.
 
 Never before has a generation documented its existence so thoroughly. But is documenting a life really the same as passing on a memory?
 

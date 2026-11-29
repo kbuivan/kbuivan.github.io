@@ -21,7 +21,7 @@ For a long time, they served to signal a social position. Now, they sometimes se
 It is no longer sufficient merely to be; one must also be visible.<br>
 And visibility demands display.
 
-Much is said about visibility on social media, often in terms of views or followers. Yet it carries a subtler imperative: to exhibit proof of one’s success, whether real, fantasised or counterfeit.
+Much is said about visibility on social media, often in terms of views or followers. It nonetheless carries a subtler imperative: to exhibit proof of one’s success, whether real, fantasised or counterfeit.
 
 When did this shift occur?<br>
 That I cannot say.
