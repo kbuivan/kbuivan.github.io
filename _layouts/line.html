@@ -27,8 +27,8 @@ layout: line-page
   {%- assign n_first = first | size -%}
   {%- assign n_text = text | size -%}
   {%- if n_first < n_text -%}{%- assign first = first | append: "." -%}{%- endif -%}
-  <li><span class="post-meta">{{ post.date | date: "%Y-%m-%d" }} · {{ mins }} {{ t_min }}</span>
-  <h3><a class="post-link" href="{{ post.url | relative_url }}"{% if post.lang != page.lang %} hreflang="{{ post.lang }}" lang="{{ post.lang }}"{% endif %}>{{ post.title | escape }}</a>{% if post.format == "article" %} <span class="post-meta">· Article</span>{% endif %}</h3>
+  <li><span class="post-meta">{% include kb-date.html date=post.date lang=page.lang %} · {{ mins }} {{ t_min }}{% if post.format == "article" %} · Article{% endif %}</span>
+  <h3><a class="post-link" href="{{ post.url | relative_url }}"{% if post.lang != page.lang %} hreflang="{{ post.lang }}" lang="{{ post.lang }}"{% endif %}>{{ post.title | escape }}</a></h3>
   <p class="kb-row-teaser" style="margin:4px 0 0;"{% if post.lang != page.lang %} lang="{{ post.lang }}"{% endif %}>{{ first | truncatewords: 50, "…" }}</p></li>
 {%- endfor %}
 </ul>

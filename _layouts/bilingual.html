@@ -1,5 +1,33 @@
 ---
-layout: post
+layout: default
 ---
-{% include lang-switch.html %}
-{{ content }}
+{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. {%- endcomment -%}
+{%- if page.lang == "fr" -%}{%- assign back_url = "/fr/" -%}{%- assign back_name = "Accueil" -%}{%- else -%}{%- assign back_url = "/" -%}{%- assign back_name = "Home" -%}{%- endif -%}
+{%- if page.season -%}
+  {%- assign season_ref = "season-" | append: page.season -%}
+  {%- assign season_page = site.pages | where: "ref", season_ref | where: "lang", page.lang | first -%}
+  {%- if season_page -%}{%- assign back_url = season_page.url -%}{%- assign back_name = season_page.title | split: " — " | first -%}{%- endif -%}
+{%- elsif page.line -%}
+  {%- assign back_line = site.data.lines | where: "key", page.line | first -%}
+  {%- if back_line -%}
+    {%- if page.lang == "fr" -%}{%- assign bl = back_line.fr -%}{%- else -%}{%- assign bl = back_line.en -%}{%- endif -%}
+    {%- assign back_url = bl.url -%}{%- assign back_name = bl.name -%}
+  {%- endif -%}
+{%- endif %}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta"><time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{% include kb-date.html date=page.date lang=page.lang %}</time></p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {% include lang-switch.html %}
+    {{ content }}
+    <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
+  </div>
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>
