@@ -1,5 +1,6 @@
 ---
 title: "Polymathe"
+ref: de-polymathe
 line: digital-exhaustion
 ---
 

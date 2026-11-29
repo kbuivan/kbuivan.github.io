@@ -1,5 +1,6 @@
 ---
 title: "La curiosité n’est pas morte"
+ref: de-curiosite
 line: digital-exhaustion
 ---
 
