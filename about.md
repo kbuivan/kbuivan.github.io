@@ -6,7 +6,10 @@ ref: about
 permalink: /about/
 ---
 
+<div class="kb-portrait-wrap">
 <div class="kb-portrait"><img src="/assets/img/kimty-bui-van.jpg" alt="Portrait of Kimty Bui-Van"></div>
+<a class="kb-portrait-link" href="https://www.linkedin.com/in/kimty-bui-van-98865a12" target="_blank" rel="noopener me">My LinkedIn profile</a>
+</div>
 
 Welcome.
 
@@ -20,7 +23,7 @@ The second was more personal. As the mother of a child starting higher education
 
 This is how AI became my first field of reflection. I soon noticed that it opened up many others, just as intriguing.
 
-AI, organisations, languages, digital exhaustion and human value may seem to belong to separate worlds. Yet they often bring me back to the same questions: how we think, how we learn, how we decide, and what remains distinctly human as our tools evolve.
+AI, organisations, languages, digital exhaustion and human value may seem to belong to separate worlds. But they often bring me back to the same questions: how we think, how we learn, how we decide, and what remains distinctly human as our tools evolve.
 
 The texts gathered here are content to leave questions open. They grow out of a curiosity for implicit assumptions, rarely questioned certainties and the less visible pathways that other approaches sometimes overlook.
 
