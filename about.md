@@ -27,7 +27,7 @@ AI, organisations, languages, digital exhaustion and human value may seem to bel
 
 The texts gathered here are content to leave questions open. They grow out of a curiosity for implicit assumptions, rarely challenged certainties and the less visible pathways that other approaches sometimes overlook.
 
-I like to start from a plain fact, a word, a behaviour or a widely held idea, and then pull the thread. Some of these paths take me well beyond where I started, and it is this journey that I would like to share with you.
+I like to start from a plain fact, a word, a behaviour or a widely held idea, and then pull the thread. Some of these paths take me well beyond where I started, and it is the path itself that I would like to share with you.
 
 What these texts have in common is not the subject itself, but the approach: taking the time to examine what seems obvious.
 
