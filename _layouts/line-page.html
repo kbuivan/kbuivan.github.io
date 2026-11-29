@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+  {%- include head.html -%}
+  <body>
+    {%- include header.html -%}
+    {%- comment -%} Bandeau de la ligne : couleur et motif de la carte de l'accueil, avec le titre de la page {%- endcomment -%}
+    <section class="kb-line-band kb-line-band-{{ page.line }}">
+      {% include line-visual.html key=page.line %}
+      <div class="wrapper kb-line-band-inner">
+        <h1 class="kb-line-title">{{ page.title | escape }}</h1>
+      </div>
+    </section>
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post">
+          <div class="post-content">
+            {{ content }}
+          </div>
+        </article>
+      </div>
+    </main>
+    {%- include footer.html -%}
+  </body>
+</html>

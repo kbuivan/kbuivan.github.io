@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: line-page
 ---
 {%- assign line = site.data.lines | where: "key", page.line | first -%}
 {%- if page.lang == "fr" -%}{%- assign l = line.fr -%}{%- else -%}{%- assign l = line.en -%}{%- endif -%}
