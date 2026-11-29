@@ -1,8 +1,9 @@
 ---
-layout: page
-title: "Agentic AI and Human Value"
-lang: en
+layout: line-page
+title: "IA agentique et valeur de l'humain"
+lang: fr
+line: agentic-ai
 ref: agentic-ai
-permalink: /agentic-ai/
+permalink: /fr/agentic-ai/
 ---
-{% include agentic-hub.html lang="en" %}
+{% include agentic-hub.html lang="fr" %}
