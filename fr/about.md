@@ -6,7 +6,10 @@ ref: about
 permalink: /fr/a-propos/
 ---
 
+<div class="kb-portrait-wrap">
 <div class="kb-portrait"><img src="/assets/img/kimty-bui-van.jpg" alt="Portrait de Kimty Bui-Van"></div>
+<a class="kb-portrait-link" href="https://www.linkedin.com/in/kimty-bui-van-98865a12" target="_blank" rel="noopener me">Mon profil LinkedIn</a>
+</div>
 
 Bienvenue.
 
