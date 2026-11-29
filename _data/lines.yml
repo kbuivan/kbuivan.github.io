@@ -47,12 +47,12 @@
   en:
     name: "Reflections"
     url: /reflections/
-    description: "Here, I share my own conclusions. Yours are still yours to draw."
+    description: "On leadership, technology and human behaviour. Here, I share my own conclusions. Yours are still yours to draw."
     link: "Read the reflections →"
   fr:
     name: "Réflexions"
     url: /fr/reflexions/
-    description: "Ici, je partage mes conclusions. Les vôtres restent libres."
+    description: "Sur le leadership, la technologie et les comportements humains. Ici, je partage mes conclusions. Les vôtres restent libres."
     link: "Lire les réflexions →"
 
 - key: decouverte
