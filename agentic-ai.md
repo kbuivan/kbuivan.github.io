@@ -1,7 +1,8 @@
 ---
-layout: page
+layout: line-page
 title: "Agentic AI and Human Value"
 lang: en
+line: agentic-ai
 ref: agentic-ai
 permalink: /agentic-ai/
 ---
