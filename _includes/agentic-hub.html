@@ -1,0 +1,32 @@
+{%- comment -%}
+Page d'entrée de la ligne IA agentique : un bloc par saison (ou série), chacun vers sa propre page.
+Les blocs viennent de _data/seasons.yml, dans l'ordre du fichier.
+Adresse de la page d'un bloc : « url » dans le bloc de langue s'il existe, sinon /agentic-ai/season-N/ (EN) ou /fr/agentic-ai/saison-N/ (FR).
+{%- endcomment -%}
+{%- assign lang = include.lang -%}
+{%- assign line = site.data.lines | where: "key", "agentic-ai" | first -%}
+{%- if lang == "fr" -%}
+  {%- assign l = line.fr -%}{%- assign t_see = "Voir les épisodes →" -%}{%- assign t_eps = "épisodes" -%}{%- assign t_pub = "épisodes publiés" -%}
+{%- else -%}
+  {%- assign l = line.en -%}{%- assign t_see = "See the episodes →" -%}{%- assign t_eps = "episodes" -%}{%- assign t_pub = "episodes published" -%}
+{%- endif -%}
+<p class="kb-hub-intro">{{ l.description }}</p>
+<div class="kb-seasons">
+{%- for entry in site.data.seasons %}
+  {%- assign key = entry[0] -%}
+  {%- assign season = entry[1] -%}
+  {%- assign info = season[lang] -%}
+  {%- assign n = key | remove: "s" -%}
+  {%- if info.url -%}{%- assign url = info.url -%}{%- elsif lang == "fr" -%}{%- assign url = "/fr/agentic-ai/saison-" | append: n | append: "/" -%}{%- else -%}{%- assign url = "/agentic-ai/season-" | append: n | append: "/" -%}{%- endif -%}
+  {%- assign items = site.posts | where: "lang", lang | where: "season", key %}
+  <a class="kb-season" href="{{ url | relative_url }}">
+    {%- if season.banner %}<img class="kb-season-banner" src="{{ season.banner | relative_url }}" alt="">{% endif %}
+    <div class="kb-season-body">
+      <h2>{{ info.title }}</h2>
+      {%- if info.status %}<p class="kb-note">{{ info.status }}</p>{% endif %}
+      <p>{{ info.description }}</p>
+      <span class="kb-season-foot"><span>{{ items.size }} {% if info.status %}{{ t_pub }}{% else %}{{ t_eps }}{% endif %}</span><span class="kb-more">{{ t_see }}</span></span>
+    </div>
+  </a>
+{%- endfor %}
+</div>

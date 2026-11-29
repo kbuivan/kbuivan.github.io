@@ -1,0 +1,21 @@
+{%- comment -%} Page d'une saison : bandeau, présentation et épisodes dans l'ordre de publication. {%- endcomment -%}
+{%- assign lang = include.lang -%}
+{%- assign season = site.data.seasons[include.key] -%}
+{%- assign info = season[lang] -%}
+{%- assign line = site.data.lines | where: "key", "agentic-ai" | first -%}
+{%- if lang == "fr" -%}{%- assign back = line.fr -%}{%- else -%}{%- assign back = line.en -%}{%- endif -%}
+<p><a class="kb-back" href="{{ back.url | relative_url }}">← {{ back.name }}</a></p>
+{%- if season.banner %}
+<p><img src="{{ season.banner | relative_url }}" alt="{{ info.banner_alt | escape }}" style="max-width:100%;height:auto;"></p>
+{%- endif %}
+{%- if info.status %}
+<p><em>{{ info.status }}</em></p>
+{%- endif %}
+<p>{{ info.description }}</p>
+{%- assign items = site.posts | where: "lang", lang | where: "season", include.key | reverse %}
+<ul class="post-list">
+{%- for post in items %}
+  <li><span class="post-meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+  <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | remove: "Agentic AI — " | remove: "IA agentique — " | escape }}</a></h3></li>
+{%- endfor %}
+</ul>

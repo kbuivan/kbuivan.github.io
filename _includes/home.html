@@ -72,7 +72,7 @@
       {%- assign words = post.content | strip_html | number_of_words %}
       {%- assign mins = words | plus: 199 | divided_by: 200 %}
       <a class="kb-feature" href="{{ post.url | relative_url }}"{% if post.lang != lang %} hreflang="{{ post.lang }}" lang="{{ post.lang }}"{% endif %}>
-        <span class="kb-tag kb-tag-{{ item.line }}" lang="{{ lang }}">{{ ld[lang].name }}</span>
+        <span class="kb-tag kb-tag-{{ item.line }}" lang="{{ lang }}">{{ ld[lang].tag | default: ld[lang].name }}</span>
         <h3>{{ post.title }}</h3>
         <p class="kb-quote">{{ q_open }}{{ q }}{{ q_close }}</p>
         <span class="kb-feature-foot" lang="{{ lang }}"><span>{{ mins }} {{ t_min }}</span><span class="kb-more">{{ t_read }}</span></span>
@@ -94,7 +94,7 @@
     <a class="kb-row" href="{{ post.url | relative_url }}">
       <span class="kb-date">{% if lang == "fr" %}{{ post.date | date: "%-d" }} {{ mois[m] }} {{ post.date | date: "%Y" }}{% else %}{{ post.date | date: "%-d %b %Y" }}{% endif %}</span>
       <span class="kb-row-main">
-        <span class="kb-row-meta"><span class="kb-tag kb-tag-{{ key }}">{{ ld[lang].name }}</span><span>{{ mins }} {{ t_min }}</span></span>
+        <span class="kb-row-meta"><span class="kb-tag kb-tag-{{ key }}">{{ ld[lang].tag | default: ld[lang].name }}</span><span>{{ mins }} {{ t_min }}</span></span>
         <span class="kb-row-title">{{ post.title | remove: "IA agentique — " | remove: "Agentic AI — " }}</span>
         <span class="kb-row-teaser">{{ post.excerpt | strip_html | strip_newlines | truncatewords: 24, "…" }}</span>
       </span>
