@@ -1,5 +1,6 @@
 ---
 title: "Les signes ostentatoires de richesse"
+ref: ref-ostentation
 line: reflexions
 ---
 
