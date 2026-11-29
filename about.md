@@ -31,6 +31,7 @@ I like to start from a simple observation, a word, a behaviour or a widely held 
 
 What these texts have in common is not the subject itself, but the approach: taking the time to examine what seems obvious.
 
-I am Kimty Bui-Van, a regulatory affairs executive and a curious observer of the links between technology, organisations, cultures and human experience.
-
 Thank you for visiting.
+
+<p class="kb-signature"><strong>Kimty Bui-Van</strong><br>
+<em>Regulatory affairs executive and curious observer of the links between technology, organisations, cultures and human experience.</em></p>
