@@ -23,11 +23,11 @@ La seconde était plus personnelle. Mère d'un enfant qui commence ses études a
 
 C'est ainsi que l'IA est devenue mon premier terrain de réflexion. Très vite, je me suis aperçue qu'elle en ouvrait beaucoup d'autres, tout aussi intrigants.
 
-L'IA, les organisations, les langues, la fatigue numérique ou la valeur de l'humain semblent appartenir à des univers distincts. Pourtant, ils me ramènent souvent aux mêmes questions : comment nous pensons, comment nous apprenons, comment nous décidons, et ce qui reste propre à l'humain lorsque nos outils évoluent.
+L'IA, les organisations, les langues, la fatigue numérique ou la valeur de l'humain semblent appartenir à des univers distincts. Pourtant, ils me ramènent souvent aux mêmes interrogations : comment nous pensons, comment nous apprenons, comment nous décidons, et ce qui reste propre à l'humain lorsque nos outils évoluent.
 
-Les textes rassemblés ici laissent volontiers les questions ouvertes. Ils naissent d'une curiosité pour les hypothèses implicites, les évidences rarement interrogées et les chemins moins visibles que d'autres approches laissent parfois de côté.
+Les textes rassemblés ici laissent volontiers les questions ouvertes. Ils naissent d'une curiosité pour les hypothèses implicites, les évidences rarement remises en cause et les chemins moins visibles que d'autres approches laissent parfois de côté.
 
-J'aime partir d'une observation simple, d'un mot, d'un comportement ou d'une idée largement admise, puis suivre les questions qu'elle soulève. Certaines pistes m'emmènent bien au-delà du thème de départ, et c'est ce cheminement que j'ai envie de partager avec vous.
+J'aime partir d'un constat simple, d'un mot, d'un comportement ou d'une idée largement admise, puis en tirer le fil. Certaines pistes m'emmènent bien au-delà du thème de départ, et c'est ce cheminement que j'ai envie de partager avec vous.
 
 Le point commun n'est pas le sujet lui-même, mais la démarche : prendre le temps d'examiner ce qui paraît évident.
 
