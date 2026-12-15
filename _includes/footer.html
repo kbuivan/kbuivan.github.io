@@ -12,4 +12,21 @@
     </span>
   </div>
 </footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9c0c47b205e45f9a7f8c04e635aed13"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics -->
+<!-- Exclusion des visites de l'autrice : ouvrir une page avec ?kbstats=off pour ne plus être comptée dans ce navigateur, ?kbstats=on pour l'être à nouveau. -->
+<script>
+  (function () {
+    try {
+      var choice = new URLSearchParams(window.location.search).get("kbstats");
+      if (choice === "off") { window.localStorage.setItem("kb-no-stats", "1"); }
+      if (choice === "on") { window.localStorage.removeItem("kb-no-stats"); }
+      if (window.localStorage.getItem("kb-no-stats") === "1") { return; }
+    } catch (e) { /* stockage indisponible : la visite est comptée normalement */ }
+    var beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.setAttribute("data-cf-beacon", '{"token": "a9c0c47b205e45f9a7f8c04e635aed13"}');
+    document.body.appendChild(beacon);
+  })();
+</script>
+<!-- End Cloudflare Web Analytics -->
