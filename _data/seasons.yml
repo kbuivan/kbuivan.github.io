@@ -21,7 +21,6 @@ s2:
   banner: /assets/img/banner-s2.JPG
   en:
     title: "Season 2 — Working with it"
-    status: "Season currently being published."
     banner_alt: "Season 2 banner: “Agentic AI: Working with it”, two silhouettes facing a network sphere. Visual generated with AI assistance."
     description: >-
       Ten episodes on what working with agentic AI changes day to day:
@@ -29,7 +28,6 @@ s2:
       deskilling, and what organisations try in response.
   fr:
     title: "Saison 2 — Composer avec"
-    status: "Saison en cours de publication."
     banner_alt: "Bandeau de la saison 2 : « Agentic AI: Working with it », deux silhouettes face à une sphère en réseau. Visuel généré avec l'aide de l'IA."
     description: >-
       Dix épisodes sur ce que le travail avec l'IA agentique change au
