@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. Pour un épisode de la série : navigation « Poursuivre la lecture » / « Épisode précédent » en fin de texte, dans la langue de lecture, en suivant l'ordre de publication de toute la série (le dernier épisode d'une saison mène au premier de la suivante). Seuls les épisodes publiés existent, donc aucun titre à venir n'apparaît. {%- endcomment -%}
+{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. Pour un épisode de la série : navigation « Continuer » / « Précédent » / « Sommaire de la saison » en fin de texte, dans la langue de lecture, en suivant l'ordre de publication de toute la série (le dernier épisode d'une saison mène au premier de la suivante). Seuls les épisodes publiés existent, donc aucun titre à venir n'apparaît. {%- endcomment -%}
 {%- if page.lang == "fr" -%}{%- assign back_url = "/fr/" -%}{%- assign back_name = "Accueil" -%}{%- else -%}{%- assign back_url = "/" -%}{%- assign back_name = "Home" -%}{%- endif -%}
 {%- if page.season -%}
   {%- assign season_ref = "season-" | append: page.season -%}
@@ -25,7 +25,13 @@ layout: default
       {%- if i_next < series.size -%}{%- assign ep_next = series[i_next] -%}{%- endif -%}
     {%- endif -%}
   {%- endfor -%}
-  {%- if page.lang == "fr" -%}{%- assign t_next = "Poursuivre la lecture" -%}{%- assign t_prev = "Épisode précédent" -%}{%- else -%}{%- assign t_next = "Continue reading" -%}{%- assign t_prev = "Previous episode" -%}{%- endif -%}
+  {%- if page.lang == "fr" -%}
+    {%- assign t_next = "Continuer" -%}{%- assign t_prev = "Précédent :" -%}
+    {%- assign t_toc = "Sommaire de la " | append: back_name | downcase | replace_first: "sommaire de la", "Sommaire de la" -%}
+  {%- else -%}
+    {%- assign t_next = "Continue" -%}{%- assign t_prev = "Previous:" -%}
+    {%- assign t_toc = back_name | append: " overview" -%}
+  {%- endif -%}
 {%- endif %}
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
@@ -42,12 +48,12 @@ layout: default
     {%- if page.season %}
     <nav class="kb-episode-nav">
       {%- if ep_next %}
-      <p class="kb-ep-next"><a href="{{ ep_next.url | relative_url }}">{{ t_next }} →<span>{{ ep_next.title | split: " — " | last | escape }}</span></a></p>
+      <p class="kb-ep-next"><a href="{{ ep_next.url | relative_url }}">{{ t_next }} → {{ ep_next.title | split: " — " | last | escape }}</a></p>
       {%- endif %}
       {%- if ep_prev %}
-      <p class="kb-ep-prev"><a href="{{ ep_prev.url | relative_url }}">← {{ t_prev }}<span>{{ ep_prev.title | split: " — " | last | escape }}</span></a></p>
+      <p class="kb-ep-prev"><a href="{{ ep_prev.url | relative_url }}">← {{ t_prev }} {{ ep_prev.title | split: " — " | last | escape }}</a></p>
       {%- endif %}
-      <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
+      <p class="kb-ep-toc"><a href="{{ back_url | relative_url }}">↑ {{ t_toc }}</a></p>
     </nav>
     {%- else %}
     <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
