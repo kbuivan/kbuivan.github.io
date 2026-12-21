@@ -240,18 +240,11 @@ h1, h2, h3 { color: $kb-navy; }
   padding-top: 1.25rem;
   border-top: 1px solid #EAF0F8;
 }
-.kb-episode-nav p { margin: 0 0 1rem; }
-.kb-ep-next a,
-.kb-ep-prev a { text-decoration: none; }
-.kb-ep-next a { font-weight: 700; color: #1F5CA1; }
-.kb-ep-prev a { color: #3A4959; }
-.kb-episode-nav span {
-  display: block;
-  margin-top: 0.15rem;
-  font-family: "Source Serif 4", Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
-}
-.kb-ep-next span { color: #16325C; }
-.kb-ep-next a:hover span,
-.kb-ep-prev a:hover span { text-decoration: underline; text-decoration-color: #E07A5F; }
+.kb-episode-nav p { margin: 0 0 0.75rem; }
+.kb-episode-nav a { text-decoration: none; }
+.kb-episode-nav a:hover { text-decoration: underline; }
+/* Suivant : orange (corail assombri pour la lisibilité, contraste 4,9:1 sur blanc) */
+.kb-ep-next a { color: #B8522F; font-weight: 700; }
+/* Précédent et sommaire : bleu de navigation */
+.kb-ep-prev a,
+.kb-ep-toc a { color: #1F5CA1; }
