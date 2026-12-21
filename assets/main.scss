@@ -234,3 +234,24 @@ h1, h2, h3 { color: $kb-navy; }
   .kb-line-title { font-size: 26px; }
   .kb-line-band .kb-visual svg { width: 240px; opacity: 0.35; }
 }
+/* Navigation entre épisodes de la série (fin de texte) */
+.kb-episode-nav {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #EAF0F8;
+}
+.kb-episode-nav p { margin: 0 0 1rem; }
+.kb-ep-next a,
+.kb-ep-prev a { text-decoration: none; }
+.kb-ep-next a { font-weight: 700; color: #1F5CA1; }
+.kb-ep-prev a { color: #3A4959; }
+.kb-episode-nav span {
+  display: block;
+  margin-top: 0.15rem;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+.kb-ep-next span { color: #16325C; }
+.kb-ep-next a:hover span,
+.kb-ep-prev a:hover span { text-decoration: underline; text-decoration-color: #E07A5F; }
