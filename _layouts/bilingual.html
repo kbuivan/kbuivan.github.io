@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. {%- endcomment -%}
+{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. Pour un épisode de la série : navigation « Poursuivre la lecture » / « Épisode précédent » en fin de texte, dans la langue de lecture, en suivant l'ordre de publication de toute la série (le dernier épisode d'une saison mène au premier de la suivante). Seuls les épisodes publiés existent, donc aucun titre à venir n'apparaît. {%- endcomment -%}
 {%- if page.lang == "fr" -%}{%- assign back_url = "/fr/" -%}{%- assign back_name = "Accueil" -%}{%- else -%}{%- assign back_url = "/" -%}{%- assign back_name = "Home" -%}{%- endif -%}
 {%- if page.season -%}
   {%- assign season_ref = "season-" | append: page.season -%}
@@ -13,6 +13,19 @@ layout: default
     {%- if page.lang == "fr" -%}{%- assign bl = back_line.fr -%}{%- else -%}{%- assign bl = back_line.en -%}{%- endif -%}
     {%- assign back_url = bl.url -%}{%- assign back_name = bl.name -%}
   {%- endif -%}
+{%- endif -%}
+{%- assign ep_prev = nil -%}{%- assign ep_next = nil -%}
+{%- if page.season -%}
+  {%- assign series = site.posts | where: "lang", page.lang | where_exp: "p", "p.season" | sort: "date" -%}
+  {%- for p in series -%}
+    {%- if p.url == page.url -%}
+      {%- assign i_prev = forloop.index0 | minus: 1 -%}
+      {%- assign i_next = forloop.index0 | plus: 1 -%}
+      {%- if i_prev >= 0 -%}{%- assign ep_prev = series[i_prev] -%}{%- endif -%}
+      {%- if i_next < series.size -%}{%- assign ep_next = series[i_next] -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if page.lang == "fr" -%}{%- assign t_next = "Poursuivre la lecture" -%}{%- assign t_prev = "Épisode précédent" -%}{%- else -%}{%- assign t_next = "Continue reading" -%}{%- assign t_prev = "Previous episode" -%}{%- endif -%}
 {%- endif %}
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
@@ -26,7 +39,19 @@ layout: default
   <div class="post-content e-content" itemprop="articleBody">
     {% include lang-switch.html %}
     {{ content }}
+    {%- if page.season %}
+    <nav class="kb-episode-nav">
+      {%- if ep_next %}
+      <p class="kb-ep-next"><a href="{{ ep_next.url | relative_url }}">{{ t_next }} →<span>{{ ep_next.title | split: " — " | last | escape }}</span></a></p>
+      {%- endif %}
+      {%- if ep_prev %}
+      <p class="kb-ep-prev"><a href="{{ ep_prev.url | relative_url }}">← {{ t_prev }}<span>{{ ep_prev.title | split: " — " | last | escape }}</span></a></p>
+      {%- endif %}
+      <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
+    </nav>
+    {%- else %}
     <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
+    {%- endif %}
   </div>
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
