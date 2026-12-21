@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. Pour un épisode de la série : navigation « Continuer » / « Précédent » / « Sommaire de la saison » en fin de texte, dans la langue de lecture, en suivant l'ordre de publication de toute la série (le dernier épisode d'une saison mène au premier de la suivante). Seuls les épisodes publiés existent, donc aucun titre à venir n'apparaît. {%- endcomment -%}
+{%- comment -%} Page d'un texte. Reprend la structure de la page d'article du thème minima, avec en plus : un lien de retour (en haut et en bas) vers la saison ou la rubrique du texte, l'accueil à défaut, et la date au format de l'accueil. Pour un épisode de la série : navigation « Continuer » / « Précédent » / « Sommaire de la saison » en fin de texte, dans la langue de lecture, en suivant l'ordre de publication de toute la série (le dernier épisode d'une saison mène au premier de la suivante). Les couleurs sont écrites directement sur les liens, pour qu'aucun style général des liens ne les remplace. Seuls les épisodes publiés existent, donc aucun titre à venir n'apparaît. {%- endcomment -%}
 {%- if page.lang == "fr" -%}{%- assign back_url = "/fr/" -%}{%- assign back_name = "Accueil" -%}{%- else -%}{%- assign back_url = "/" -%}{%- assign back_name = "Home" -%}{%- endif -%}
 {%- if page.season -%}
   {%- assign season_ref = "season-" | append: page.season -%}
@@ -46,14 +46,14 @@ layout: default
     {% include lang-switch.html %}
     {{ content }}
     {%- if page.season %}
-    <nav class="kb-episode-nav">
+    <nav class="kb-episode-nav" style="margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid #EAF0F8;">
       {%- if ep_next %}
-      <p class="kb-ep-next"><a href="{{ ep_next.url | relative_url }}">{{ t_next }} → {{ ep_next.title | split: " — " | last | escape }}</a></p>
+      <p class="kb-ep-next" style="margin:0 0 0.75rem;"><a style="color:#B8522F;font-weight:700;text-decoration:none;" href="{{ ep_next.url | relative_url }}">{{ t_next }} → {{ ep_next.title | split: " — " | last | escape }}</a></p>
       {%- endif %}
       {%- if ep_prev %}
-      <p class="kb-ep-prev"><a href="{{ ep_prev.url | relative_url }}">← {{ t_prev }} {{ ep_prev.title | split: " — " | last | escape }}</a></p>
+      <p class="kb-ep-prev" style="margin:0 0 0.75rem;"><a style="color:#1F5CA1;text-decoration:none;" href="{{ ep_prev.url | relative_url }}">← {{ t_prev }} {{ ep_prev.title | split: " — " | last | escape }}</a></p>
       {%- endif %}
-      <p class="kb-ep-toc"><a href="{{ back_url | relative_url }}">↑ {{ t_toc }}</a></p>
+      <p class="kb-ep-toc" style="margin:0 0 0.75rem;"><a style="color:#1F5CA1;text-decoration:none;" href="{{ back_url | relative_url }}">↑ {{ t_toc }}</a></p>
     </nav>
     {%- else %}
     <p class="kb-back"><a href="{{ back_url | relative_url }}">← {{ back_name }}</a></p>
